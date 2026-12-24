@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <section class="overview">
+          <h2 class="overview__title">Your Result</h2>
+          <div class="overview__circle">
+            <span class="overview__score">76</span>
+            of 100
+          </div>
+          <div class="overview__grade">Great</div>
+          <p class="overview__feedback">
+            You scored higher than 65% of the people who have taken these tests.
+          </p>
+        </section>
+        <section class="summary">
+          <h2 class="summary__title">Summary</h2>
+          <ul class="summary__list">
+            <li class="summary-item" data-color="reaction">
+              <div class="summary-item__group">
+                <img src="./assets/icon-reaction.svg" alt="" />
+                <span>Reaction</span>
+              </div>
+              <div class="summary-item__ratio">
+                <strong class="summary-item__score">80</strong> / 100
+              </div>
+            </li>
+            <li class="summary-item" data-color="memory">
+              <div class="summary-item__group">
+                <img src="./assets/icon-memory.svg" alt="" />
+                <span>Memory</span>
+              </div>
+              <div class="summary-item__ratio">
+                <strong class="summary-item__score">92</strong> / 100
+              </div>
+            </li>
+            <li class="summary-item" data-color="verbal">
+              <div class="summary-item__group">
+                <img src="./assets/icon-verbal.svg" alt="" />
+                <span>Verbal</span>
+              </div>
+              <div class="summary-item__ratio">
+                <strong class="summary-item__score">61</strong> / 100
+              </div>
+            </li>
+            <li class="summary-item" data-color="visual">
+              <div class="summary-item__group">
+                <img src="./assets/icon-visual.svg" alt="" />
+                <span>Visual</span>
+              </div>
+              <div class="summary-item__ratio">
+                <strong class="summary-item__score">73</strong> / 100
+              </div>
+            </li>
+          </ul>
+          <button class="card__button" type="button">Continue</button>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
