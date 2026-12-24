@@ -19,9 +19,11 @@
 
   --light-slate-blue: hsl(252, 100%, 67%);
   --light-royal-blue: hsl(241, 81%, 54%);
-  --gradient-1: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%))
-    --violet-blue: hsla(256, 72%, 46%, 1);
+  --gradient-1: linear-gradient(var(--light-slate-blue), var(--light-royal-blue));
+
+  --violet-blue: hsla(256, 72%, 46%, 1);
   --persian-blue: hsla(241, 72%, 46%, 0);
+  --gradient-2: linear-gradient(var(--violet-blue), var(--persian-blue));
 
   --fs-base: 1.125rem;
 }
@@ -38,7 +40,6 @@ main {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  /* justify-content: center; */
   align-items: center;
 }
 
@@ -57,7 +58,7 @@ main {
   align-items: center;
   justify-content: center;
   gap: 1.5rem;
-  background: linear-gradient(var(--light-slate-blue), var(--light-royal-blue));
+  background: var(--gradient-1);
   text-align: center;
   font-size: 1rem;
   color: var(--navy-200);
@@ -74,7 +75,7 @@ main {
   display: flex;
   flex-direction: column;
   padding: 2.5rem;
-  background: linear-gradient(var(--violet-blue), var(--persian-blue));
+  background: var(--gradient-2);
   border-radius: 50%;
   aspect-ratio: 1 / 1;
 }
@@ -172,7 +173,7 @@ main {
 }
 
 .card__button:hover, .card__button:focus-visible {
-  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  background: var(--gradient-1);
 }
 
 .card__button:focus-visible {
